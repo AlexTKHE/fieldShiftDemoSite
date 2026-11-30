@@ -1,6 +1,6 @@
-# Fieldshift V2
+# Fieldshift V3
 
-A local Vite prototype for the TMP 122 multi-surface baseball cleat. The product images are ImageGen concept renders based on the team’s shared pitch deck. The proposed two-outsole kit comes from the latest deck and venture outline. Fieldshift is a working brand name.
+A Vite prototype for the TMP 122 modular cleat. Baseball is the initial concept, with soccer and football shown as potential future designs. The product images are ImageGen concept renders based on the team’s shared pitch deck. The proposed two-outsole kit comes from the latest deck and venture outline. Fieldshift is a working brand name.
 
 ## Run the demo
 

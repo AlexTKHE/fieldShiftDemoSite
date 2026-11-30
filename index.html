@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#14182b">
-  <meta name="description" content="Fieldshift is a baseball cleat concept with a swappable outsole for different playing surfaces.">
-  <title>Fieldshift | Multi-Surface Baseball Cleats</title>
+  <meta name="description" content="Fieldshift is a modular multi-sport footwear concept launching with baseball.">
+  <title>Fieldshift | Multi-Sport Modular Cleats</title>
   <link rel="icon" href="./mark.png" type="image/png">
   <link rel="stylesheet" href="./src/style.css">
   <script type="module" src="./src/main.js"></script>
@@ -16,6 +16,7 @@
     <div class="frame nav">
       <a class="brand" href="#top" aria-label="Fieldshift home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>FIELDSHIFT</a>
       <nav aria-label="Main navigation">
+        <a href="#sports">Sports</a>
         <a href="#outsoles">Outsoles</a>
         <a href="#mechanism">How it works</a>
         <a href="#kit">Shop</a>
@@ -29,9 +30,9 @@
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="frame hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow"><span></span> BASEBALL FOOTWEAR CONCEPT</p>
+          <p class="eyebrow"><span></span> MULTI-SPORT FOOTWEAR CONCEPT</p>
           <h1 id="hero-title">New field.<br><em>Same cleat.</em></h1>
-          <p class="hero-description">One pair of cleats. Interchangeable outsoles. Adapt to different playing surfaces without buying or carrying multiple pairs of shoes.</p>
+          <p class="hero-description">Interchangeable outsoles for changing playing surfaces. Starting with baseball, with sport-specific footwear concepts for soccer and football.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#kit">Shop starter kits</a>
             <a class="text-link" href="#mechanism">See the swap</a>
@@ -45,9 +46,19 @@
     </section>
 
     <div class="surface-strip">
-      <div class="frame strip-inner"><span>FOR TRAVEL BALL</span><span>DIRT <i></i> GRASS <i></i> TURF</span></div>
+      <div class="frame strip-inner"><span>STARTING WITH BASEBALL</span><span>DIRT <i></i> GRASS <i></i> TURF</span></div>
     </div>
 
+    <section class="frame sports-section" id="sports" aria-labelledby="sports-title">
+      <p class="eyebrow">THE FIELDSHIFT LINEUP</p><h2 id="sports-title">Choose your sport.</h2>
+      <div class="switcher sport-switcher" role="group" aria-label="Choose a sport">
+        <button class="switch" type="button" data-sport="baseball" aria-pressed="true">Baseball</button>
+        <button class="switch" type="button" data-sport="soccer" aria-pressed="false">Soccer</button>
+        <button class="switch" type="button" data-sport="football" aria-pressed="false">Football</button>
+      </div>
+      <div class="sport-panel" aria-live="polite"><p class="eyebrow" id="sport-status">INITIAL PRODUCT CONCEPT</p><h3 id="sport-name">Fieldshift Baseball</h3><p id="sport-copy">Molded studs for dirt and grass, turf tread for artificial surfaces, and optional metal spikes where permitted.</p><p class="sport-options" id="sport-options">Molded · Turf · Metal</p><a class="button button-primary" id="sport-action" href="#kit">Shop baseball starter kits</a></div>
+      <p class="shop-note">Soccer and football are proposed future sport-specific designs. Cross-sport compatibility, performance and pricing have not been validated.</p>
+    </section>
     <section class="frame benefits" aria-label="Fieldshift benefits">
       <p class="eyebrow">BUILT FOR THE WAY YOU PLAY</p>
       <div class="benefit-grid">
@@ -59,7 +70,7 @@
     </section>
     <section class="frame section outsole-section" id="outsoles" aria-labelledby="outsoles-title">
       <div class="section-lead">
-        <div><p class="eyebrow">THE OUTSOLES</p><h2 id="outsoles-title">Pick your surface.</h2></div>
+        <div><p class="eyebrow">BASEBALL OUTSOLES</p><h2 id="outsoles-title">Pick your surface.</h2></div>
         <p>Take the same upper and cushioned midsole from the dirt diamond to the turf complex. Swap the entire outsole to match the field.</p>
       </div>
       <div class="explorer">
@@ -122,7 +133,7 @@
 
     <section class="frame section kit-section" id="kit" aria-labelledby="kit-title">
       <div class="section-lead">
-        <div><p class="eyebrow">THE STARTER KIT</p><h2 id="kit-title">One pair.<br> Two outsole sets.</h2></div>
+        <div><p class="eyebrow">BASEBALL STARTER KIT</p><h2 id="kit-title">One pair.<br> Two outsole sets.</h2></div>
         <p>The proposed starter kit includes one pair of shoes, molded outsoles, and turf outsoles. Replacement or additional outsoles would be available separately.</p>
       </div>
       <div class="shop-grid">
@@ -138,7 +149,7 @@
       </div>
     </section>
     <section class="frame section parts-section" id="parts">
-      <div class="section-lead"><div><p class="eyebrow">REPLACEMENT COMPONENTS</p><h2>Replace the part.<br>Not the system.</h2></div><p>Keep usable components and replace what wears out. Replacement parts must match the original shoe size and attachment system.</p></div>
+      <div class="section-lead"><div><p class="eyebrow">BASEBALL REPLACEMENT COMPONENTS</p><h2>Replace the part.<br>Not the system.</h2></div><p>Keep usable components and replace what wears out. Replacement parts must match the original shoe size and attachment system.</p></div>
       <div class="parts-grid">
         <form class="shop-panel" data-product="outsole"><h3>Replacement outsole set</h3><p class="kit-price" data-price>$24.99</p><label for="out-age">Package</label><select id="out-age" name="age"><option>Youth</option><option>Adult</option></select><label for="out-size">Matching US shoe size</label><select id="out-size" name="size" required></select><label for="out-type">Outsole type</label><select id="out-type" name="extra"></select><button class="button button-primary" type="submit">Add to demo bag</button><p class="shop-note" data-added role="status"></p></form>
         <form class="shop-panel" data-product="shoe"><h3>Replacement shoes</h3><p class="kit-price" data-price>$64.99</p><label for="shoe-age">Package</label><select id="shoe-age" name="age"><option>Youth</option><option>Adult</option></select><label for="shoe-size">Matching US shoe size</label><select id="shoe-size" name="size" required></select><p class="shop-note">One pair of shoes, no outsoles. For same-size replacement only.</p><button class="button button-primary" type="submit">Add to demo bag</button><p class="shop-note" data-added role="status"></p></form>

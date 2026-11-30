@@ -231,3 +231,11 @@ form .button { justify-self: start; margin-top: .6rem; }
 .bag-line small {display:block;color:var(--muted);margin:.3rem 0}.bag-line button {border:0;background:none;color:var(--blue);text-decoration:underline;padding:0}.bag-line > div:last-child{text-align:right}
 #continue-shop {margin-top:1rem;width:100%}
 @media(max-width:780px){.benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.shop-grid,.parts-grid{grid-template-columns:1fr}.iteration .benefit-grid{grid-template-columns:1fr}.nav nav{gap:.6rem}.nav nav a{font-size:.78rem}}
+.sports-section { padding-block: 3rem; border-bottom: 1px solid var(--line); }
+.sports-section h2 { font-size: clamp(2.5rem,4.5vw,4.5rem); margin: .5rem 0 1.2rem; }
+.sport-switcher { max-width: 580px; }
+.sport-panel { margin-top: 1rem; padding: clamp(1.2rem,3vw,2rem); border: 1px solid var(--line); border-radius: 8px; background: white; }
+.sport-panel h3 { font-size: 1.8rem; margin: .4rem 0; }
+.sport-panel p:not(.eyebrow) { color: var(--muted); margin-bottom: .9rem; }
+.sport-panel .sport-options { font-weight: 750; }
+.sports-section > .shop-note { margin-top: .8rem; }

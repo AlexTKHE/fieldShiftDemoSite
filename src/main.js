@@ -164,7 +164,7 @@ function configureShop(form){
     const range=age.value==='Youth'?[1,2,3,4,5,6]:[7,8,9,10,11,12,13];
     range.forEach(n=>size.add(new Option(String(n),String(n))));
     if(extra){extra.replaceChildren();if(type==='kit')extra.add(new Option('No extra set','none'));
-      ['Molded','Turf',...(age.value==='Adult'?['Metal']:[])].forEach(n=>extra.add(new Option(n+(type==='kit'?` (+${money(prices.outsole[age.value])})`:''),n)));}
+      ['Molded','Turf','Metal'].forEach(n=>extra.add(new Option((n==='Metal'?'Metal spikes (where permitted)':n)+(type==='kit'?` (+${money(prices.outsole[age.value])})`:''),n)));}
     refreshPrice();form.querySelector('[data-added]').textContent='';
   }
   age.addEventListener('change',resetOptions);extra?.addEventListener('change',refreshPrice);resetOptions();
@@ -178,3 +178,18 @@ document.querySelectorAll('[data-product]').forEach(configureShop);
 document.querySelectorAll('[data-bag]').forEach(b=>b.addEventListener('click',()=>{renderBag();bagDialog.showModal();}));
 bagDialog.querySelector('.close-dialog').addEventListener('click',()=>bagDialog.close());
 document.querySelector('#continue-shop').addEventListener('click',()=>bagDialog.close());
+
+const sports = {
+ baseball: ['INITIAL PRODUCT CONCEPT','Fieldshift Baseball','Molded studs for dirt and grass, turf tread for artificial surfaces, and optional metal spikes where permitted.','Molded · Turf · Metal'],
+ soccer: ['FUTURE PRODUCT CONCEPT','Fieldshift Soccer','A proposed soccer-specific shoe with interchangeable traction for natural grass and artificial surfaces.','Firm ground · Artificial grass · Turf'],
+ football: ['FUTURE PRODUCT CONCEPT','Fieldshift Football','A proposed American football-specific shoe with interchangeable traction for grass and artificial surfaces.','Molded grass studs · Artificial turf traction']
+};
+const sportButtons = document.querySelectorAll('[data-sport]');
+for (const button of sportButtons) button.addEventListener('click', () => {
+ const sport = button.dataset.sport;
+ sportButtons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+ ['status','name','copy','options'].forEach((field,i) => document.querySelector('#sport-'+field).textContent = sports[sport][i]);
+ const action = document.querySelector('#sport-action');
+ action.textContent = sport === 'baseball' ? 'Shop baseball starter kits' : 'See how the swap works';
+ action.href = sport === 'baseball' ? '#kit' : '#mechanism';
+});
